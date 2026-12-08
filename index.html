@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Franzo, desenvolvedor Java</title>
+  <meta name="description" content="Felipe Moura Franzo: estagiário de desenvolvimento Java na Trix Tecnologia Inteligente e estudante de Ciência da Computação no CEUB, em Brasília.">
+  <meta name="theme-color" content="#F6F7F4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Felipe Franzo, desenvolvedor Java">
+  <meta property="og:description" content="Estagiário Java na Trix Tecnologia Inteligente e estudante de Ciência da Computação no CEUB.">
+  <meta property="og:url" content="https://felipemourafranzo.github.io/">
+  <meta property="og:image" content="https://felipemourafranzo.github.io/assets/og.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('motion');
+      // se as animações não carregarem a tempo, mostra tudo parado
+      setTimeout(function () { if (!r.classList.contains('ready')) r.classList.remove('motion'); }, 3000);
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Azulejos: quatro peças que se encaixam em qualquer rotação -->
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <symbol id="az-a" viewBox="0 0 100 100">
+      <rect width="100" height="100" style="fill:var(--az-bg)"/>
+      <path d="M0 0L100 100H0Z" fill="currentColor"/>
+      <circle cx="100" cy="0" r="34" style="fill:var(--az-2)"/>
+    </symbol>
+    <symbol id="az-b" viewBox="0 0 100 100">
+      <rect width="100" height="100" style="fill:var(--az-bg)"/>
+      <circle cx="0" cy="100" r="100" fill="currentColor"/>
+      <circle cx="0" cy="100" r="62" style="fill:var(--az-bg)"/>
+      <circle cx="0" cy="100" r="34" style="fill:var(--az-2)"/>
+    </symbol>
+    <symbol id="az-c" viewBox="0 0 100 100">
+      <rect width="100" height="100" style="fill:var(--az-bg)"/>
+      <circle cx="50" cy="0" r="50" fill="currentColor"/>
+      <circle cx="50" cy="100" r="20" style="fill:var(--az-2)"/>
+    </symbol>
+    <symbol id="az-d" viewBox="0 0 100 100">
+      <rect width="100" height="100" fill="currentColor"/>
+      <circle cx="0" cy="0" r="50" style="fill:var(--az-bg)"/>
+      <circle cx="100" cy="100" r="50" style="fill:var(--az-bg)"/>
+      <circle cx="100" cy="0" r="16" style="fill:var(--az-2)"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="top">
+    <a class="top-name" href="#topo">Felipe Franzo</a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="hero" id="topo" aria-labelledby="nome">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-name" id="nome">
+            <span class="line"><span>Felipe</span></span>
+            <span class="line"><span>Franzo</span></span>
+          </h1>
+          <p class="hero-lede" data-rise>Desenvolvedor Java em formação. Estagiário na Trix Tecnologia Inteligente e estudante de Ciência da Computação no CEUB.</p>
+          <div class="hero-actions" data-rise>
+            <a class="btn btn-solid" href="mailto:felipemfranzo@gmail.com">Enviar e-mail</a>
+            <a class="btn btn-line" href="#projetos">Ver projetos</a>
+          </div>
+        </div>
+
+        <div class="panel" data-panel>
+          <figure class="panel-photo" data-photo>
+            <img src="assets/foto.webp" width="960" height="1200" alt="Retrato de Felipe Franzo, de óculos e camisa preta">
+          </figure>
+          <span class="az" style="--r:0deg"><svg><use href="#az-a"/></svg></span>
+          <span class="az" style="--r:90deg"><svg><use href="#az-c"/></svg></span>
+          <span class="az" style="--r:0deg"><svg><use href="#az-d"/></svg></span>
+          <span class="az" style="--r:270deg"><svg><use href="#az-b"/></svg></span>
+          <span class="az" style="--r:180deg"><svg><use href="#az-b"/></svg></span>
+          <span class="az" style="--r:90deg"><svg><use href="#az-a"/></svg></span>
+          <span class="az" style="--r:0deg"><svg><use href="#az-c"/></svg></span>
+          <span class="az" style="--r:90deg"><svg><use href="#az-d"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="band" aria-hidden="true">
+      <div class="band-track">
+        <span class="band-set">
+          <span>Felipe Franzo</span><svg class="band-az"><use href="#az-c"/></svg>
+          <span>Desenvolvedor Java</span><svg class="band-az"><use href="#az-b"/></svg>
+          <span>Felipe Franzo</span><svg class="band-az"><use href="#az-c"/></svg>
+          <span>Desenvolvedor Java</span><svg class="band-az"><use href="#az-b"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <section class="sec sobre" id="sobre" aria-labelledby="sobre-t">
+      <div class="wrap sobre-grid">
+        <h2 class="sec-title" id="sobre-t">Sobre mim</h2>
+        <div class="sobre-body">
+          <p class="sobre-text">Tenho 19 anos, moro em Brasília e curso Ciência da Computação no CEUB. Na Trix Tecnologia Inteligente, desenvolvo e mantenho sistemas em Java com JSF 2, Struts e Hibernate, sobre bancos PostgreSQL e Oracle, e contribuo tanto com a arquitetura quanto com as correções do dia a dia. Quero seguir crescendo como desenvolvedor full stack.</p>
+          <dl class="facts">
+            <div><dt>Trabalho</dt><dd>Estagiário de desenvolvimento na Trix Tecnologia Inteligente, desde 2026</dd></div>
+            <div><dt>Estudo</dt><dd>Ciência da Computação no CEUB, desde 2026</dd></div>
+            <div><dt>Cidade</dt><dd>Brasília, DF</dd></div>
+            <div><dt>Idiomas</dt><dd>Português e inglês intermediário</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec uso" aria-labelledby="uso-t">
+      <div class="wrap">
+        <h2 class="sec-title" id="uso-t">O que eu uso</h2>
+        <ul class="wall" data-wall>
+          <li><img src="assets/icons/java.svg" alt="" width="48" height="48"><span>Java</span></li>
+          <li><span class="glyph" aria-hidden="true">JSF</span><span>JSF 2</span></li>
+          <li><span class="glyph" aria-hidden="true">ST</span><span>Struts</span></li>
+          <li><img src="assets/icons/hibernate.svg" alt="" width="48" height="48"><span>Hibernate</span></li>
+          <li><img src="assets/icons/postgresql.svg" alt="" width="48" height="48"><span>PostgreSQL</span></li>
+          <li><img src="assets/icons/oracle.svg" alt="" width="48" height="48"><span>Oracle</span></li>
+          <li><span class="glyph" aria-hidden="true">SQL</span><span>SQL e procedures</span></li>
+          <li><span class="glyph" aria-hidden="true">WF</span><span>Wildfly</span></li>
+          <li><img src="assets/icons/gitlab.svg" alt="" width="48" height="48"><span>Git e GitLab</span></li>
+          <li><img src="assets/icons/linux.svg" alt="" width="48" height="48"><span>Linux</span></li>
+          <li><img src="assets/icons/html5.svg" alt="" width="48" height="48"><span>HTML</span></li>
+          <li><img src="assets/icons/css3.svg" alt="" width="48" height="48"><span>CSS</span></li>
+          <li><img src="assets/icons/javascript.svg" alt="" width="48" height="48"><span>JavaScript</span></li>
+          <li><img src="assets/icons/python.svg" alt="" width="48" height="48"><span>Python</span></li>
+          <li class="wall-az" aria-hidden="true"><span class="az"><svg><use href="#az-b"/></svg></span></li>
+          <li class="wall-az" aria-hidden="true"><span class="az" style="--r:180deg"><svg><use href="#az-a"/></svg></span></li>
+        </ul>
+        <div class="tools">
+          <h3 class="tools-title">Ferramentas do dia a dia</h3>
+          <ul>
+            <li><img class="tools-icon" src="assets/icons/eclipse.svg" alt="" width="30" height="30">Eclipse</li>
+            <li><img class="tools-icon" src="assets/icons/vscode.svg" alt="" width="30" height="30">VS Code</li>
+            <li><img class="tools-icon" src="assets/icons/dbeaver.svg" alt="" width="30" height="30">DBeaver</li>
+            <li><img class="tools-icon" src="assets/icons/swagger.svg" alt="" width="30" height="30">Swagger</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec projetos" id="projetos" aria-labelledby="proj-t">
+      <div class="wrap">
+        <h2 class="sec-title" id="proj-t">Projetos</h2>
+        <ul class="rows" data-rows>
+          <li>
+            <a class="row" href="https://xmartelinho.com.br/" target="_blank" rel="noopener" data-preview="0" draggable="false">
+              <span class="row-img"><img src="assets/projetos/martelinho.webp" width="1280" height="800" alt="Página inicial do site X Martelinho" draggable="false"></span>
+              <span class="row-name">X Martelinho</span>
+              <span class="row-desc">Site da oficina de martelinho de ouro de um cliente, em Lins/SP.</span>
+              <span class="row-meta">Site para cliente, 2026</span>
+            </a>
+          </li>
+          <li>
+            <a class="row" href="https://felipemourafranzo.github.io/guia-leonida/" target="_blank" rel="noopener" data-preview="1" draggable="false">
+              <span class="row-img"><img src="assets/projetos/leonida.webp" width="1280" height="800" alt="Página inicial do Guia Leonida" draggable="false"></span>
+              <span class="row-name">Guia Leonida</span>
+              <span class="row-desc">Guia de fã de GTA VI com foco em acessibilidade.</span>
+              <span class="row-meta">Projeto da faculdade, 2026</span>
+            </a>
+          </li>
+        </ul>
+        <a class="text-link" href="https://github.com/Felipemourafranzo" target="_blank" rel="noopener">Ver mais projetos no GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contato: o rodapé azul aparece por baixo da página -->
+  <footer class="contato" id="contato" aria-labelledby="contato-t">
+    <div class="contato-tiles" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><use href="#az-b" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-c" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-a" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-d" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-b" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-c" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-a" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-d" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-b" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-c" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-a" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-d" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-b" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-c" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-a" width="100" height="100"/></svg><svg viewBox="0 0 100 100"><use href="#az-d" width="100" height="100"/></svg>
+    </div>
+    <div class="wrap contato-in">
+      <h2 class="contato-title" id="contato-t">Vamos conversar?</h2>
+      <p class="contato-lede">Aberto a novas oportunidades e projetos.</p>
+      <a class="contato-mail" href="mailto:felipemfranzo@gmail.com">felipemfranzo@gmail.com</a>
+
+      <div class="contato-links">
+        <button class="btn btn-light" type="button" data-copy="felipemfranzo@gmail.com">Copiar e-mail</button>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/felipemfz/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Felipemourafranzo" target="_blank" rel="noopener">GitHub</a>
+        <span class="sr-only" aria-live="polite" data-copy-status></span>
+      </div>
+
+      <div class="contato-bottom">
+        <span>© 2026 Felipe Moura Franzo</span>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- prévia dos projetos que segue o mouse -->
+  <div class="preview" aria-hidden="true">
+    <div class="preview-track">
+      <img src="assets/projetos/martelinho.webp" alt="" draggable="false">
+      <img src="assets/projetos/leonida.webp" alt="" draggable="false">
+    </div>
+  </div>
+</body>
+</html>
